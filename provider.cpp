@@ -95,6 +95,7 @@ int32_t render(void *handle, InfiltratrSurface *surface) {
     }
     return OK;
 }
+#include "encode.hpp"
 constexpr InfiltratrImageProviderV1 make_table() {
     InfiltratrImageProviderV1 api{};
     api.struct_size = sizeof api;
@@ -107,6 +108,7 @@ constexpr InfiltratrImageProviderV1 make_table() {
     api.render = render;
     api.thumbnail = render;
     api.close = close_reader;
+    api.write = encode;
     return api;
 }
 constexpr auto table = make_table();

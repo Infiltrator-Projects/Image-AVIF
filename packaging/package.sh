@@ -47,8 +47,8 @@ X-Infiltrator-Source-Revision: $revision
 X-Infiltrator-Common-Revision: $common
 X-Infiltrator-Native-Profile: $profile
 X-Infiltrator-Resource-SHA256: $sha
-Description: InfiltratorOS $repository decoder for the Image v1 ABI
- AVIF still pictures with an independent AV1 intra decoder.
+Description: InfiltratorOS $repository reader and writer for the Image v1 ABI
+ AVIF still images, lossless 8-bit AV1 encoding, transparency and thumbnails.
 CONTROL
 deb="${package}_${version}_${arch}.deb"
 dpkg-deb --root-owner-group -Zxz --build "$root" "$stage/$deb"
