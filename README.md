@@ -18,10 +18,12 @@ The writer preserves the supplied 8-bit pixels exactly. It does not reproduce so
 
 Both the portable package and the native installer install only `/System/Resources/DataTypes/Images/image-avif.so`. Run the released installer with `--help` for build options. Open Image Viewer's file requester and press **F5** to refresh the folder.
 
-Run `make check` with GCC or Clang. The check loads the module through the public interface, tests real images and exact round trips including transparency and a multi-tile frame, checks the decoded pixels and rejects unwanted ELF dependencies. The release workflow tests both installer profiles in Image Viewer and opens an extensionless file from its thumbnail via FileRequester. The test fixtures are AVIF conversions of the InfiltratorOS Image-PNG coastline and palette fixtures. They stay in the source tree.
+Run `make check` with GCC or Clang. The check loads the module through the public interface, tests real images and exact round trips including transparency and a multi-tile frame, checks the decoded pixels and rejects unwanted ELF dependencies. The test fixtures are AVIF conversions of the InfiltratorOS Image-PNG coastline and palette fixtures. They stay in the source tree.
 
 ## Format references
 
 The implementation uses the [AV1 Image File Format](https://aomediacodec.github.io/av1-avif/) and [AV1 Bitstream and Decoding Process](https://aomediacodec.github.io/av1-spec/). The numeric tables for entropy decoding, scan order, fixed-point transforms and quantisation are derived from the normative values in that specification. No external decoder source is bundled.
 
 Licensed under GPL-3.0-or-later. See LICENSE.
+
+The release uses local image fixtures to verify decoding and package contents. The native installer reports missing build tools without installing other packages.
