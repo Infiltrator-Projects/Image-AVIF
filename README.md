@@ -27,3 +27,5 @@ The implementation uses the [AV1 Image File Format](https://aomediacodec.github.
 Licensed under GPL-3.0-or-later. See LICENSE.
 
 The release uses local image fixtures to verify decoding and package contents. The native installer reports missing build tools without installing other packages.
+
+The package and provider ID are both `image-avif`. Both installers put `image-avif.so` in the existing Images directory.
