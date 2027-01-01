@@ -5,7 +5,7 @@ set -euo pipefail
 export LC_ALL=C
 cd "$(dirname "$0")/.."
 umask 022
-readonly repository='Image-AVIF' module='sample-image-avif.so'
+readonly repository='Image-AVIF' module='image-avif.so'
 readonly directory='/System/Resources/DataTypes/Images'
 readonly package="infiltrator-image-avif"
 readonly common='6c8afb0a16d3aa74ee05d486f06afc63dd8b8ecf'

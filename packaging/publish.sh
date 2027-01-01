@@ -31,7 +31,7 @@ if gh release view "$tag" --json isDraft > /dev/null 2>&1; then
 else
     gh release create "$tag" "dist/$run" "dist/$deb" --target "$GITHUB_SHA" --draft \
         --title "Image-AVIF $version" \
-        --notes 'AVIF still images, lossless 8-bit AV1 encoding, transparency and thumbnails. Both installers place sample-image-avif.so in /System/Resources/DataTypes/Images.'
+        --notes 'Both installers put image-avif.so in /System/Resources/DataTypes/Images. The provider ID is image-avif. The supported image formats are unchanged.'
 fi
 verify draft
 gh release edit "$tag" --draft=false --latest

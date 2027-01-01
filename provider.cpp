@@ -100,7 +100,7 @@ constexpr InfiltratrImageProviderV1 make_table() {
     InfiltratrImageProviderV1 api{};
     api.struct_size = sizeof api;
     api.abi_version = INFILTRATR_IMAGE_PROVIDER_ABI;
-    api.id = "sample-image-avif";
+    api.id = "image-avif";
     api.name = "AVIF";
     api.extensions = "avif";
     api.probe = probe;

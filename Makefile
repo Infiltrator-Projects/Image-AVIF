@@ -3,7 +3,7 @@
 .DELETE_ON_ERROR:
 CXX ?= c++
 CC ?= cc
-OUTPUT := build/sample-image-avif.so
+OUTPUT := build/image-avif.so
 HEADERS := $(wildcard *.hpp) $(wildcard include/infiltratr/*.h)
 FLAGS := -O2 -Iinclude -Wall -Wextra -Wpedantic -Werror -Wshadow
 MODULE_FLAGS := -ffreestanding -fno-math-errno -ffp-contract=off -fno-builtin -fno-exceptions -fno-rtti -fPIC -fvisibility=hidden \
